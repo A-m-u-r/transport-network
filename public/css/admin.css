@@ -1,0 +1,269 @@
+.header-link {
+    color: inherit;
+    text-decoration: none;
+}
+
+#header {
+    background-image: url("../src/images/HEADER.png");
+}
+
+#logo {
+    overflow: hidden;
+    text-indent: -9999px;
+    white-space: nowrap;
+}
+
+#mainmenu {
+    position: relative;
+    background-image: url("../src/images/MENU.png");
+}
+
+#mainmenu #access {
+    position: absolute;
+    top: 8px;
+    right: 18px;
+    left: auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #fff;
+}
+
+#mainmenu #access form {
+    display: inline;
+}
+
+#mainmenu #access button,
+.button,
+div.form .buttons button,
+td.actions button {
+    border: 1px solid #65615d;
+    background: #7d7974;
+    color: #ffffff;
+    cursor: pointer;
+    font: bold 12px Arial, sans-serif;
+    padding: 6px 12px;
+    text-decoration: none;
+}
+
+#mainmenu #access button {
+    padding: 2px 8px;
+}
+
+#content {
+    width: auto;
+    min-height: 360px;
+    margin: 18px 20px 0;
+    box-sizing: border-box;
+}
+
+.page-heading {
+    margin-bottom: 18px;
+}
+
+.page-heading h1 {
+    margin-bottom: 8px;
+}
+
+.page-heading p,
+.hint-block,
+.hint {
+    color: #666;
+}
+
+.with-action {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.button.secondary {
+    background: #ececeb;
+    color: #555;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.metric {
+    border: 1px solid #d7d4cf;
+    padding: 14px;
+    background: #f7f7f6;
+}
+
+.metric span {
+    display: block;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.metric strong {
+    color: #14429c;
+    font-size: 28px;
+}
+
+.rules {
+    border-top: 1px solid #ddd;
+    padding-top: 16px;
+}
+
+.rules ul {
+    margin-left: 18px;
+}
+
+.route-summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.route-summary span {
+    border: 1px solid #d7d4cf;
+    background: #f7f7f6;
+    padding: 8px 10px;
+}
+
+.line-station-panels {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 18px;
+}
+
+.form-panel {
+    border-top: 1px solid #dedbd6;
+    padding-top: 14px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 12px;
+}
+
+.data-table th,
+.data-table td {
+    border-bottom: 1px solid #dedbd6;
+    padding: 9px 8px;
+    vertical-align: middle;
+}
+
+.data-table thead th {
+    background: #ececeb;
+    color: #333;
+}
+
+.data-table .actions {
+    width: 220px;
+    white-space: nowrap;
+}
+
+td.actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+td.actions form {
+    display: inline;
+}
+
+td.actions button {
+    padding: 3px 8px;
+}
+
+.avatar {
+    width: 46px;
+    height: 46px;
+    object-fit: cover;
+    border: 1px solid #d0cdc8;
+}
+
+div.form input,
+div.form select {
+    box-sizing: border-box;
+    max-width: 100%;
+    min-width: 260px;
+    padding: 6px;
+}
+
+div.form input[type="file"],
+.checkbox-row input {
+    min-width: auto;
+}
+
+.auth-form {
+    max-width: 360px;
+}
+
+.checkbox-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin: 4px 0 12px;
+}
+
+.flash-success,
+.flash-error {
+    margin-bottom: 14px;
+    padding: 10px;
+}
+
+.flash-success {
+    background: #e6efc2;
+    border: 1px solid #c6d880;
+    color: #264409;
+}
+
+.flash-error {
+    background: #fbe3e4;
+    border: 1px solid #fbc2c4;
+    color: #8a1f11;
+}
+
+nav[role="navigation"] {
+    margin-top: 12px;
+}
+
+@media (max-width: 780px) {
+    .container {
+        width: auto;
+        margin: 0;
+    }
+
+    #mainmenu {
+        height: auto;
+        min-height: 86px;
+        padding-bottom: 42px;
+    }
+
+    #mainmenu #access {
+        top: auto;
+        right: auto;
+        bottom: 10px;
+        left: 20px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .with-action {
+        display: block;
+    }
+
+    .line-station-panels {
+        grid-template-columns: 1fr;
+    }
+}
